@@ -1,0 +1,196 @@
+[
+    {
+        "rank": "a",
+        "file": "2",
+        "archetype": "pawn",
+        "color": "white"
+    },
+    {
+        "rank": "b",
+        "file": "2",
+        "archetype": "pawn",
+        "color": "white"
+    },
+    {
+        "rank": "c",
+        "file": "2",
+        "archetype": "pawn",
+        "color": "white"
+    },
+    {
+        "rank": "d",
+        "file": "2",
+        "archetype": "pawn",
+        "color": "white"
+    },
+    {
+        "rank": "e",
+        "file": "2",
+        "archetype": "pawn",
+        "color": "white"
+    },
+    {
+        "rank": "f",
+        "file": "2",
+        "archetype": "pawn",
+        "color": "white"
+    },
+    {
+        "rank": "g",
+        "file": "2",
+        "archetype": "pawn",
+        "color": "white"
+    },
+    {
+        "rank": "h",
+        "file": "2",
+        "archetype": "pawn",
+        "color": "white"
+    },
+    {
+        "rank": "a",
+        "file": "1",
+        "archetype": "tower",
+        "color": "white"
+    },
+    {
+        "rank": "b",
+        "file": "1",
+        "archetype": "horse",
+        "color": "white"
+    },
+    {
+        "rank": "c",
+        "file": "1",
+        "archetype": "bishop",
+        "color": "white"
+    },
+    {
+        "rank": "d",
+        "file": "1",
+        "archetype": "queen",
+        "color": "white"
+    },
+    {
+        "rank": "e",
+        "file": "1",
+        "archetype": "king",
+        "color": "white"
+    },
+    {
+        "rank": "f",
+        "file": "1",
+        "archetype": "bishop",
+        "color": "white"
+    },
+    {
+        "rank": "g",
+        "file": "1",
+        "archetype": "horse", 
+        "color": "white"
+    },
+    {
+        "rank": "h",
+        "file": "1",
+        "archetype": "tower", 
+        "color": "white"
+    },
+
+    {
+        "rank": "a",
+        "file": "7",
+        "archetype": "pawn",
+        "color": "black"
+    },
+    {
+        "rank": "b",
+        "file": "7",
+        "archetype": "pawn",
+        "color": "black"
+    },
+    {
+        "rank": "c",
+        "file": "7",
+        "archetype": "pawn",
+        "color": "black"
+    },
+    {
+        "rank": "d",
+        "file": "7",
+        "archetype": "pawn",
+        "color": "black"
+    },
+    {
+        "rank": "e",
+        "file": "7",
+        "archetype": "pawn",
+        "color": "black"
+    },
+    {
+        "rank": "f",
+        "file": "7",
+        "archetype": "pawn",
+        "color": "black"
+    },
+    {
+        "rank": "g",
+        "file": "7",
+        "archetype": "pawn",
+        "color": "black"
+    },
+    {
+        "rank": "h",
+        "file": "7",
+        "archetype": "pawn",
+        "color": "black"
+    },
+
+    {
+        "rank": "a",
+        "file": "8",
+        "archetype": "tower", 
+        "color": "black"
+    },
+    {
+        "rank": "b",
+        "file": "8",
+        "archetype": "horse", 
+        "color": "black"
+    },
+    {
+        "rank": "c",
+        "file": "8",
+        "archetype": "bishop",
+        "color": "black"
+    },
+    {
+        "rank": "d",
+        "file": "8",
+        "archetype": "queen",
+        "color": "black"
+    }, 
+    {
+        "rank": "e",
+        "file": "8",
+        "archetype": "king",
+        "color": "black"
+    }, 
+    {
+        "rank": "f",
+        "file": "8",
+        "archetype": "bishop",
+        "color": "black"
+    },
+    {
+        "rank": "g",
+        "file": "8",
+        "archetype": "horse", 
+        "color": "black"
+    },
+    {
+        "rank": "h",
+        "file": "8",
+        "archetype": "tower", 
+        "color": "black"
+    }
+]

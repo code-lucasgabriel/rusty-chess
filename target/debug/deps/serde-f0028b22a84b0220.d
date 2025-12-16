@@ -1,0 +1,14 @@
+/home/lab-lucasgabriel/repos/rusty-chess/target/debug/deps/serde-f0028b22a84b0220.d: /home/lab-lucasgabriel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/lab-lucasgabriel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/lab-lucasgabriel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/lab-lucasgabriel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/lab-lucasgabriel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/lab-lucasgabriel/repos/rusty-chess/target/debug/build/serde-5e55967fd4a49097/out/private.rs
+
+/home/lab-lucasgabriel/repos/rusty-chess/target/debug/deps/libserde-f0028b22a84b0220.rlib: /home/lab-lucasgabriel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/lab-lucasgabriel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/lab-lucasgabriel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/lab-lucasgabriel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/lab-lucasgabriel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/lab-lucasgabriel/repos/rusty-chess/target/debug/build/serde-5e55967fd4a49097/out/private.rs
+
+/home/lab-lucasgabriel/repos/rusty-chess/target/debug/deps/libserde-f0028b22a84b0220.rmeta: /home/lab-lucasgabriel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/lab-lucasgabriel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/lab-lucasgabriel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/lab-lucasgabriel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/lab-lucasgabriel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/lab-lucasgabriel/repos/rusty-chess/target/debug/build/serde-5e55967fd4a49097/out/private.rs
+
+/home/lab-lucasgabriel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/home/lab-lucasgabriel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/home/lab-lucasgabriel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/home/lab-lucasgabriel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/home/lab-lucasgabriel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/home/lab-lucasgabriel/repos/rusty-chess/target/debug/build/serde-5e55967fd4a49097/out/private.rs:
+
+# env-dep:OUT_DIR=/home/lab-lucasgabriel/repos/rusty-chess/target/debug/build/serde-5e55967fd4a49097/out

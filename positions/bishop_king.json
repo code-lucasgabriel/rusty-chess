@@ -1,0 +1,38 @@
+[
+    {
+        "rank": "a",
+        "file": "1",
+        "archetype": "king",
+        "color": "white"
+    },
+    {
+        "rank": "a",
+        "file": "7",
+        "archetype": "king",
+        "color": "black"
+    },
+    {
+        "rank": "c",
+        "file": "6",
+        "archetype": "bishop",
+        "color": "white"
+    },
+    {
+        "rank": "g",
+        "file": "2",
+        "archetype": "bishop",
+        "color": "black"
+    },
+    {
+        "rank": "h",
+        "file": "3",
+        "archetype": "king",
+        "color": "white"
+    },
+    {
+        "rank": "d",
+        "file": "4",
+        "archetype": "bishop",
+        "color": "white"
+    }
+]
