@@ -31,7 +31,6 @@ impl Piece {
             Archetype::Tower => if self.color == Color::White { 'T' } else {'t'},
             Archetype::Pawn => if self.color == Color::White { 'P' } else {'p'},
             Archetype::Horse => if self.color == Color::White { 'H' } else {'h'},
-            _ => { '*' },
         }
     }
 }
