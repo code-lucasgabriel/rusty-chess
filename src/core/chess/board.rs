@@ -1,11 +1,14 @@
 use crate::core::chess::piece::{self, Archetype, Color, Piece};
 use serde::Deserialize;
+use std::collections::HashSet;
 use std::fs::File;
 use std::path::Path;
 
 pub struct Board {
     pub squares: [Option<Piece>; 64],
     pub turn: Color,
+    pub files_set: HashSet<char>,
+    pub ranks_set: HashSet<char>,
 }
 
 #[derive(Debug, Deserialize)]
@@ -113,9 +116,14 @@ impl Board {
             squares[idx] = Some(new_piece);
         }
 
+        let files_set = HashSet::from(['1', '2', '3', '4', '5', '6', '7', '8']);
+        let ranks_set = HashSet::from(['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h']);
+
         Board {
             squares,
             turn: Color::White,
+            files_set,
+            ranks_set,
         }
     }
 
